@@ -19,8 +19,8 @@ Copy a theme code and ensure it ends in "999" to work correctly. Paste it into t
 Try this Fox McCloud theme (Color):   
 ```https://i.postimg.cc/Hkgb2NZP/IMG_5358.jpg*16777215*16733525*3*0*0*999```
 
-Yoshi theme (Black & White):   
-```https://i.postimg.cc/kGD8b0Ty/1FFD1462-41E7-40A8-874D-0393FF2E2FC4.jpg*0*0*3*16777215*0*999```
+Fox McCloud theme (Black & White):   
+```https://i.postimg.cc/Hkgb2NZP/IMG_5358.jpg*0*0*4*0*0*999```
 
 ### Image Hosting
 It's recommended that you create a free user account at http://postimages.org to host your images. Creating an account allows you to manage image libraries that you can copy direct links to directly from the Pebble settings page.
